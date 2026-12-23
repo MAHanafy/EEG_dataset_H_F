@@ -13,3 +13,10 @@
 - Feature 1 (at index 24) is used to store the current phase of the experiment. This can be 0 = PLANNING, 1 = TASK, 2 = RESTING.
 - Noraxon EMG, Joystick, and Hand Dynamometer data are not recorded in this experiment, so their values are all zeros.
 - The timestamp is monotonic, not UNIX time.
+
+## Citation
+If you use this dataset, please cite:
+
+M. A. Hanafy, S. Yusufjonov, P. SharafianArdakani, D. Yusufjonov, M. M. Rayguru, and D. O. Popa, "A Dual-Validation Framework for Temporal Robustness Assessment in Brain-Computer Interfaces for Motor Imagery," Technologies, vol. 13, no. 12, art. 595, 2025. https://doi.org/10.3390/technologies13120595
+
+Analysis code: https://github.com/MAHanafy/Motor_Imagery_WS_CS_P
