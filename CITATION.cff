@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite the paper below."
+title: "Hands and Feet Motor Imagery EEG Dataset"
+type: dataset
+authors:
+  - family-names: Hanafy
+    given-names: Mohamed A.
+    orcid: "https://orcid.org/0009-0000-3855-9502"
+  - family-names: Yusufjonov
+    given-names: Saykhun
+  - family-names: SharafianArdakani
+    given-names: P.
+  - family-names: Yusufjonov
+    given-names: Djaykhun
+  - family-names: Rayguru
+    given-names: M. M.
+  - family-names: Popa
+    given-names: Dan O.
+repository-code: "https://github.com/MAHanafy/EEG_dataset_H_F"
+preferred-citation:
+  type: article
+  title: "A Dual-Validation Framework for Temporal Robustness Assessment in Brain-Computer Interfaces for Motor Imagery"
+  authors:
+    - family-names: Hanafy
+      given-names: Mohamed A.
+      orcid: "https://orcid.org/0009-0000-3855-9502"
+    - family-names: Yusufjonov
+      given-names: Saykhun
+    - family-names: SharafianArdakani
+      given-names: P.
+    - family-names: Yusufjonov
+      given-names: Djaykhun
+    - family-names: Rayguru
+      given-names: M. M.
+    - family-names: Popa
+      given-names: Dan O.
+  journal: Technologies
+  volume: 13
+  issue: 12
+  start: 595
+  year: 2025
+  doi: 10.3390/technologies13120595
